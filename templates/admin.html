@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="overlay">
+<div class="container">
+
+    <h1>Admin Login</h1>
+
+    <form method="POST">
+        <input type="password" name="password" placeholder="Enter Admin Password" required>
+        <button type="submit">Login</button>
+    </form>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+</div>
+</div>
+
+</body>
+</html>
